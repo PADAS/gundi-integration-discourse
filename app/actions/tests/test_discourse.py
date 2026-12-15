@@ -86,3 +86,9 @@ async def test_request_failed_on_post(mock_response_topics, mock_response_post_w
                 apikey=mock_apikey,
                 include_tags=['er-notify']
             )
+
+
+def test_type_description_defaults_to_the_portal_text():
+    from app import settings
+
+    assert settings.INTEGRATION_TYPE_DESCRIPTION == "hide-technology-card"
